@@ -85,7 +85,7 @@ export function SocialLinks() {
       className="flex w-full flex-col items-start mt-2 gap-2"
     >
       <h2 id="social-links-title" className="text-base font-bold">
-        Find me <span className="text-blue-500">elsewhere</span>
+        Find me <span className="text-zinc-400">elsewhere</span>
       </h2>
       <div className="grid w-full grid-cols-1 gap-2 sm:grid-cols-2">
         <a

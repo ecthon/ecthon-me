@@ -24,9 +24,26 @@
   }
 }
 
+@keyframes dot-twinkle {
+  0%,
+  100% {
+    opacity: 0.14;
+    transform: scale(0.8);
+  }
+
+  50% {
+    opacity: 0.34;
+    transform: scale(1.15);
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .illustration-float {
     animation: illustration-float 8s ease-in-out infinite;
+  }
+
+  .dot-twinkle {
+    animation: dot-twinkle 4s ease-in-out infinite;
   }
 }
 

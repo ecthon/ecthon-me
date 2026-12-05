@@ -101,7 +101,7 @@ export default function Home() {
             alt="Ecthon"
             width={1536}
             height={1024}
-            className="size-full object-contain"
+            className="size-full object-contain illustration-float"
           />
         </div>
 

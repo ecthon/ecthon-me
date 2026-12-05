@@ -84,7 +84,7 @@ export default function Home() {
     <div className="flex min-h-dvh w-full flex-col px-3 py-4 sm:px-6 sm:py-8">
       <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col items-start justify-start rounded-lg p-3 sm:p-6 lg:p-8">
         <div className="flex w-full items-center gap-2">
-          <div className="flex size-8 border border-gray-300/25 flex-none items-center justify-center overflow-hidden rounded-full">
+          <div className="flex size-10 flex-none items-center justify-center overflow-hidden rounded-full border border-zinc-200">
             <Image
               src="https://github.com/ecthon.png"
               alt="Ecthon"
@@ -93,7 +93,7 @@ export default function Home() {
               className="size-full object-cover"
             />
           </div>
-          <h1 className="shrink-0 text-md font-bold">ecthon</h1>
+          <h1 className="shrink-0 text-lg font-semibold tracking-tight">ecthon</h1>
         </div>
         <div className="flex min-h-[30vh] w-full flex-1 items-center justify-center sm:min-h-[35vh]">
           <Image

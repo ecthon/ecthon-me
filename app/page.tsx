@@ -92,14 +92,14 @@ export default function Home() {
           />
         </div>
 
-        <div className="flex w-full flex-col items-start gap-4">
+        <div className="flex w-full flex-col items-start gap-2">
           <h2 className="text-base font-bold">Find me elsewhere</h2>
-          <div className="grid w-full grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
+          <div className="grid w-full grid-cols-1 gap-2 sm:grid-cols-2">
             <a
               href="https://github.com/ecthon"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex w-full items-center justify-between gap-3 rounded-xl border border-zinc-200 p-3 transition-colors hover:bg-zinc-50 sm:rounded-2xl sm:p-4"
+              className="flex w-full items-center justify-between gap-3 rounded-xl border border-zinc-100 p-3 transition-colors hover:bg-zinc-50 sm:rounded-2xl sm:p-4"
             >
               <div className="flex min-w-0 items-center gap-3">
                 <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-100 text-zinc-600 dark:bg-zinc-800 dark:text-zinc-400">
@@ -116,7 +116,7 @@ export default function Home() {
               href="https://www.linkedin.com/in/ecthon/"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex w-full items-center justify-between gap-3 rounded-xl border border-zinc-200 p-3 transition-colors hover:bg-zinc-50 sm:rounded-2xl sm:p-4"
+              className="flex w-full items-center justify-between gap-3 rounded-xl border border-zinc-100 p-3 transition-colors hover:bg-zinc-50 sm:rounded-2xl sm:p-4"
             >
               <div className="flex min-w-0 items-center gap-3">
                 <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-100 text-zinc-600 dark:bg-zinc-800 dark:text-zinc-400">
@@ -133,7 +133,7 @@ export default function Home() {
           <button
             type="button"
             onClick={copyEmail}
-            className="flex w-full items-center justify-between gap-3 rounded-xl border border-zinc-200 p-3 transition-colors hover:bg-zinc-50 sm:rounded-2xl sm:p-4"
+            className="flex w-full items-center justify-between gap-3 rounded-xl border border-zinc-100 p-3 transition-colors hover:bg-zinc-50 sm:rounded-2xl sm:p-4"
             aria-label="Copiar endereço de e-mail ecthon@gmail.com"
           >
             <div className="flex min-w-0 items-center gap-3">

@@ -149,7 +149,8 @@ export default function Home() {
           </button>
         </div>
       </main>
-      <footer className="mx-auto flex h-20 w-full max-w-3xl shrink-0 items-center justify-end sm:h-24">
+      <footer className="mx-auto flex h-20 w-full max-w-3xl shrink-0 items-center justify-between px-3 sm:h-24 sm:px-6 lg:px-8">
+        <p className="text-xs text-zinc-500 dark:text-zinc-400">© 2026 ecthon</p>
         <Image
           src="/pedra.png"
           alt="Pedra"

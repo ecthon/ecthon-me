@@ -1,12 +1,14 @@
 "use client";
 
 import Image from "next/image";
+import { useEffect, useState } from "react";
 import { HugeiconsIcon } from '@hugeicons/react'
 import GithubIcon from "@hugeicons/core-free-icons/GithubIcon";
 import ArrowUpRight01Icon from "@hugeicons/core-free-icons/ArrowUpRight01Icon";
 import Linkedin02Icon from "@hugeicons/core-free-icons/Linkedin02Icon";
 import Mail02Icon from "@hugeicons/core-free-icons/Mail02Icon";
 import Copy01Icon from "@hugeicons/core-free-icons/Copy01Icon";
+import CheckIcon from "@hugeicons/core-free-icons/CheckIcon";
 import { toast } from "@/components/ui/toast";
 
 function copyToClipboardFallback(text: string) {
@@ -33,7 +35,17 @@ function copyToClipboardFallback(text: string) {
 }
 
 export default function Home() {
+  const [emailCopied, setEmailCopied] = useState(false);
+
+  useEffect(() => {
+    if (!emailCopied) return;
+
+    const timeoutId = window.setTimeout(() => setEmailCopied(false), 1800);
+    return () => window.clearTimeout(timeoutId);
+  }, [emailCopied]);
+
   async function copyEmail() {
+    setEmailCopied(false);
     const email = "ecthon@gmail.com";
     const toastId = toast.add({
       title: "Copying email...",
@@ -57,6 +69,7 @@ export default function Home() {
         type: "success",
         timeout: 5000,
       });
+      setEmailCopied(true);
     } catch {
       toast.update(toastId, {
         title: "Could not copy email",
@@ -133,7 +146,7 @@ export default function Home() {
           <button
             type="button"
             onClick={copyEmail}
-            className="flex w-full items-center justify-between gap-3 rounded-xl border border-zinc-100 p-3 transition-colors hover:bg-zinc-50 sm:rounded-2xl sm:p-4"
+            className="flex w-full items-center justify-between gap-3 rounded-xl border border-zinc-100 p-3 transition-all duration-150 hover:bg-zinc-50 active:scale-[0.99] sm:rounded-2xl sm:p-4"
             aria-label="Copiar endereço de e-mail ecthon@gmail.com"
           >
             <div className="flex min-w-0 items-center gap-3">
@@ -145,7 +158,12 @@ export default function Home() {
                 <p className="text-xs font-medium text-zinc-400">Have an idea? Let&apos;s talk!</p>
               </div>
             </div>
-            <HugeiconsIcon icon={Copy01Icon} size={18} strokeWidth={1.5} className="shrink-0 text-zinc-400" />
+            <HugeiconsIcon
+              icon={emailCopied ? CheckIcon : Copy01Icon}
+              size={18}
+              strokeWidth={1.5}
+              className={`shrink-0 transition-all duration-200 ${emailCopied ? "scale-110 text-emerald-600" : "text-zinc-400"}`}
+            />
           </button>
         </div>
       </main>

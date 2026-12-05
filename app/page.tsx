@@ -81,7 +81,7 @@ export default function Home() {
   }
 
   return (
-    <div className="flex min-h-dvh w-full flex-col px-3 py-4 sm:px-6 sm:py-8">
+    <div className="flex min-h-dvh w-full flex-col bg-white px-3 py-4 text-neutral-900 sm:px-6 sm:py-8">
       <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col items-start justify-start rounded-lg p-3 sm:p-6 lg:p-8">
         <div className="flex w-full items-center gap-2">
           <div className="flex size-10 flex-none items-center justify-center overflow-hidden rounded-full border border-zinc-200">
@@ -115,7 +115,7 @@ export default function Home() {
               className="flex w-full items-center justify-between gap-3 rounded-xl border border-zinc-100 p-3 transition-colors hover:bg-zinc-50 sm:rounded-2xl sm:p-4"
             >
               <div className="flex min-w-0 items-center gap-3">
-                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-100 text-zinc-600 dark:bg-zinc-800 dark:text-zinc-400">
+                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-100 text-zinc-600">
                   <HugeiconsIcon icon={GithubIcon} size={20} color="currentColor" strokeWidth={1.5} />
                 </div>
                 <div className="flex min-w-0 flex-col items-start gap-0">
@@ -132,7 +132,7 @@ export default function Home() {
               className="flex w-full items-center justify-between gap-3 rounded-xl border border-zinc-100 p-3 transition-colors hover:bg-zinc-50 sm:rounded-2xl sm:p-4"
             >
               <div className="flex min-w-0 items-center gap-3">
-                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-100 text-zinc-600 dark:bg-zinc-800 dark:text-zinc-400">
+                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-100 text-zinc-600">
                   <HugeiconsIcon icon={Linkedin02Icon} size={20} color="currentColor" strokeWidth={1.5} />
                 </div>
                 <div className="flex min-w-0 flex-col items-start gap-0">
@@ -150,7 +150,7 @@ export default function Home() {
             aria-label="Copiar endereço de e-mail ecthon@gmail.com"
           >
             <div className="flex min-w-0 items-center gap-3">
-              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-100 text-zinc-600 dark:bg-zinc-800 dark:text-zinc-400">
+              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-100 text-zinc-600">
                 <HugeiconsIcon icon={Mail02Icon} size={20} color="currentColor" strokeWidth={1.5} />
               </div>
               <div className="flex min-w-0 flex-col items-start gap-0">
@@ -168,7 +168,7 @@ export default function Home() {
         </div>
       </main>
       <footer className="mx-auto flex h-20 w-full max-w-3xl shrink-0 items-center justify-between px-3 sm:h-24 sm:px-6 lg:px-8">
-        <p className="text-xs text-zinc-500 dark:text-zinc-400">© 2026 ecthon</p>
+        <p className="text-xs text-zinc-500">© 2026 ecthon</p>
         <Image
           src="/pedra.png"
           alt="Pedra"

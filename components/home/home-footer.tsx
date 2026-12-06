@@ -7,7 +7,7 @@ export function HomeFooter() {
         © 2026 <span className="font-semibold">@ecthon.</span> 👾
       </p>
       <Image
-        src="/pedra.png"
+        src="/stone.png"
         alt="Pedra"
         width={1536}
         height={1024}

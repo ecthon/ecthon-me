@@ -9,6 +9,7 @@ import Mail02Icon from "@hugeicons/core-free-icons/Mail02Icon";
 import Copy01Icon from "@hugeicons/core-free-icons/Copy01Icon";
 import CheckIcon from "@hugeicons/core-free-icons/CheckIcon";
 import { toast } from "@/components/ui/toast";
+import Directions02Icon from "@hugeicons/core-free-icons/Directions02Icon";
 
 function copyToClipboardFallback(text: string) {
   const textarea = document.createElement("textarea");
@@ -82,11 +83,21 @@ export function SocialLinks() {
   return (
     <section
       aria-labelledby="social-links-title"
-      className="flex w-full flex-col items-start mt-2 gap-2"
+      className="flex w-full flex-col items-start mt-2 gap-3 sm:mt-4"
     >
-      <h2 id="social-links-title" className="text-base font-bold">
-        Find me <span className="text-zinc-400">elsewhere</span>
-      </h2>
+      <div className="flex w-full items-center justify-between">        
+        <h2 id="social-links-title" className="text-base font-bold">
+          Find me <span className="text-zinc-400">elsewhere</span>
+        </h2>
+        <div className="flex h-8 w-8 items-center justify-center rounded-lg text-zinc-600">
+          <HugeiconsIcon
+            icon={Directions02Icon}
+            size={20}
+            color="currentColor"
+            strokeWidth={1.5}
+          />
+        </div>
+      </div>
       <div className="grid w-full grid-cols-1 gap-2 sm:grid-cols-2">
         <a
           href="https://github.com/ecthon"

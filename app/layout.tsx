@@ -16,6 +16,10 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "ecthon ",
   description: "Portfólio e links de Ecthon",
+  icons: {
+    icon: "/hipo.jpeg",
+    apple: "/hipo.jpeg",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

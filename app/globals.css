@@ -2,8 +2,8 @@
 
 :root {
   color-scheme: light;
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #faf6ef;
+  --foreground: #292524;
 }
 
 @theme inline {

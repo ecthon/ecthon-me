@@ -15,7 +15,7 @@ export function HomeHero() {
   return (
     <section
       aria-labelledby="home-hero-title"
-      className="relative isolate flex w-full flex-1 flex-col items-center bg-[linear-gradient(to_bottom,transparent_62%,rgba(255,255,255,0.7)_82%,white_100%),radial-gradient(circle,rgba(24,24,27,0.12)_1px,transparent_1px)] bg-[length:100%_100%,20px_20px]"
+      className="relative isolate flex w-full flex-1 flex-col items-center bg-[linear-gradient(to_bottom,transparent_62%,rgba(250,246,239,0.7)_82%,#faf6ef_100%),radial-gradient(circle,rgba(120,90,60,0.14)_1px,transparent_1px)] bg-[length:100%_100%,20px_20px]"
     >
       <div
         aria-hidden="true"
@@ -30,19 +30,19 @@ export function HomeHero() {
               animationDelay: dot.delay,
               animationDuration: dot.duration,
             }}
-            className="dot-twinkle absolute size-0.5 rounded-full bg-zinc-700 opacity-20"
+            className="dot-twinkle absolute size-0.5 rounded-full bg-stone-500 opacity-20"
           />
         ))}
       </div>
       <div className="relative z-10 flex w-full justify-center px-2 pb-4 pt-6 sm:pb-6 sm:pt-8">
         <h2
           id="home-hero-title"
-          className="max-w-2xl text-center text-2xl font-semibold leading-tight tracking-tight text-zinc-900 sm:text-3xl"
+          className="max-w-2xl text-center text-2xl font-semibold leading-tight tracking-tight text-stone-800 sm:text-3xl"
         >
           Building something somewhere in the world.
         </h2>
       </div>
-      <div className="relative z-10 isolate flex min-h-[30vh] w-full flex-1 items-center justify-center before:pointer-events-none before:absolute before:left-1/2 before:top-1/2 before:z-0 before:h-[82%] before:w-[88%] before:-translate-x-1/2 before:-translate-y-1/2 before:rounded-full before:bg-[radial-gradient(circle,rgba(96,176,238,0.58)_0%,rgba(96,176,238,0.34)_38%,rgba(96,176,238,0.14)_62%,transparent_82%)] before:blur-[14px] before:content-[''] sm:min-h-[35vh]">
+      <div className="relative z-10 isolate flex min-h-[30vh] w-full flex-1 items-center justify-center before:pointer-events-none before:absolute before:left-1/2 before:top-1/2 before:z-0 before:h-[82%] before:w-[88%] before:-translate-x-1/2 before:-translate-y-1/2 before:rounded-full before:bg-[radial-gradient(circle,rgba(217,119,87,0.35)_0%,rgba(217,119,87,0.22)_38%,rgba(217,119,87,0.10)_62%,transparent_82%)] before:blur-[14px] before:content-[''] sm:min-h-[35vh]">
         <Image
           src="/earth.png"
           alt="Ecthon"

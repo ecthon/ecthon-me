@@ -87,9 +87,9 @@ export function SocialLinks() {
     >
       <div className="flex w-full items-center justify-between">        
         <h2 id="social-links-title" className="text-base font-bold">
-          Find me <span className="text-zinc-400">elsewhere</span>
+          Find me <span className="text-stone-400">elsewhere</span>
         </h2>
-        <div className="flex h-8 w-8 items-center justify-center rounded-lg text-zinc-600">
+        <div className="flex h-8 w-8 items-center justify-center rounded-2xl text-stone-500">
           <HugeiconsIcon
             icon={Directions02Icon}
             size={20}
@@ -103,10 +103,10 @@ export function SocialLinks() {
           href="https://github.com/ecthon"
           target="_blank"
           rel="noopener noreferrer"
-          className="flex w-full items-center justify-between gap-3 rounded-xl border border-zinc-100 p-3 transition-colors hover:bg-zinc-50 sm:rounded-2xl sm:p-4"
+          className="flex w-full items-center justify-between gap-3 rounded-3xl border border-stone-200/70 bg-white/80 p-3 shadow-[0_1px_8px_rgba(120,90,60,0.06)] transition-all hover:bg-white hover:shadow-[0_4px_20px_rgba(120,90,60,0.10)] sm:p-4"
         >
           <div className="flex min-w-0 items-center gap-3">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-100 text-zinc-600">
+            <div className="flex h-8 w-8 items-center justify-center rounded-2xl bg-[#f3ead9] text-stone-500">
               <HugeiconsIcon
                 icon={GithubIcon}
                 size={20}
@@ -116,7 +116,7 @@ export function SocialLinks() {
             </div>
             <div className="flex min-w-0 flex-col items-start gap-0">
               <p className="text-sm font-semibold">GitHub</p>
-              <p className="text-xs font-medium text-zinc-400">
+              <p className="text-xs font-medium text-stone-400">
                 Code &amp; projects
               </p>
             </div>
@@ -125,17 +125,17 @@ export function SocialLinks() {
             icon={ArrowUpRight01Icon}
             size={18}
             strokeWidth={1.5}
-            className="shrink-0 text-zinc-400"
+            className="shrink-0 text-stone-400"
           />
         </a>
         <a
           href="https://www.linkedin.com/in/ecthon/"
           target="_blank"
           rel="noopener noreferrer"
-          className="flex w-full items-center justify-between gap-3 rounded-xl border border-zinc-100 p-3 transition-colors hover:bg-zinc-50 sm:rounded-2xl sm:p-4"
+          className="flex w-full items-center justify-between gap-3 rounded-3xl border border-stone-200/70 bg-white/80 p-3 shadow-[0_1px_8px_rgba(120,90,60,0.06)] transition-all hover:bg-white hover:shadow-[0_4px_20px_rgba(120,90,60,0.10)] sm:p-4"
         >
           <div className="flex min-w-0 items-center gap-3">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-100 text-zinc-600">
+            <div className="flex h-8 w-8 items-center justify-center rounded-2xl bg-[#f3ead9] text-stone-500">
               <HugeiconsIcon
                 icon={Linkedin02Icon}
                 size={20}
@@ -145,7 +145,7 @@ export function SocialLinks() {
             </div>
             <div className="flex min-w-0 flex-col items-start gap-0">
               <p className="text-sm font-semibold">LinkedIn</p>
-              <p className="text-xs font-medium text-zinc-400">
+              <p className="text-xs font-medium text-stone-400">
                 Professional network
               </p>
             </div>
@@ -154,18 +154,18 @@ export function SocialLinks() {
             icon={ArrowUpRight01Icon}
             size={18}
             strokeWidth={1.5}
-            className="shrink-0 text-zinc-400"
+            className="shrink-0 text-stone-400"
           />
         </a>
       </div>
       <button
         type="button"
         onClick={copyEmail}
-        className="flex w-full items-center justify-between gap-3 rounded-xl border border-zinc-100 p-3 transition-all duration-150 hover:bg-zinc-50 active:scale-[0.99] sm:rounded-2xl sm:p-4"
+        className="flex w-full items-center justify-between gap-3 rounded-3xl border border-stone-200/70 bg-white/80 p-3 shadow-[0_1px_8px_rgba(120,90,60,0.06)] transition-all duration-150 hover:bg-white hover:shadow-[0_4px_20px_rgba(120,90,60,0.10)] active:scale-[0.99] sm:p-4"
         aria-label="Copiar endereço de e-mail ecthon@gmail.com"
       >
         <div className="flex min-w-0 items-center gap-3">
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-100 text-zinc-600">
+          <div className="flex h-8 w-8 items-center justify-center rounded-2xl bg-[#f3ead9] text-stone-500">
             <HugeiconsIcon
               icon={Mail02Icon}
               size={20}
@@ -175,7 +175,7 @@ export function SocialLinks() {
           </div>
           <div className="flex min-w-0 flex-col items-start gap-0">
             <p className="text-sm font-semibold">Get in touch</p>
-            <p className="text-xs font-medium text-zinc-400">
+            <p className="text-xs font-medium text-stone-400">
               Have an idea? Let&apos;s talk!
             </p>
           </div>
@@ -184,7 +184,7 @@ export function SocialLinks() {
           icon={emailCopied ? CheckIcon : Copy01Icon}
           size={18}
           strokeWidth={1.5}
-          className={`shrink-0 transition-all duration-200 ${emailCopied ? "scale-110 text-emerald-600" : "text-zinc-400"}`}
+          className={`shrink-0 transition-all duration-200 ${emailCopied ? "scale-110 text-emerald-600" : "text-stone-400"}`}
         />
       </button>
     </section>
